@@ -1,0 +1,6 @@
+[
+  {"marketplace": "ebay", "order_id": "E-1001", "lines": [{"sku": "SWITCH-24", "quantity": 2}]},
+  {"marketplace": "ebay", "order_id": "E-1001", "lines": [{"sku": "SWITCH-24", "quantity": 2}]},
+  {"marketplace": "amazon", "order_id": "A-2001", "lines": [{"sku": "ROUTER-AX", "quantity": 3}]},
+  {"marketplace": "shopify", "order_id": "S-3001", "lines": [{"sku": "ROUTER-AX", "quantity": 1}]}
+]
